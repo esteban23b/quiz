@@ -1,0 +1,14 @@
+C:\Users\Marenco\source\repos\calcuqu\calcuqu\obj\Debug\net8.0\calcuqu.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Marenco\source\repos\calcuqu\calcuqu\obj\Debug\net8.0\calcuqu.AssemblyInfoInputs.cache
+C:\Users\Marenco\source\repos\calcuqu\calcuqu\obj\Debug\net8.0\calcuqu.AssemblyInfo.cs
+C:\Users\Marenco\source\repos\calcuqu\calcuqu\obj\Debug\net8.0\calcuqu.csproj.CoreCompileInputs.cache
+C:\Users\Marenco\source\repos\calcuqu\calcuqu\bin\Debug\net8.0\calcuqu.exe
+C:\Users\Marenco\source\repos\calcuqu\calcuqu\bin\Debug\net8.0\calcuqu.deps.json
+C:\Users\Marenco\source\repos\calcuqu\calcuqu\bin\Debug\net8.0\calcuqu.runtimeconfig.json
+C:\Users\Marenco\source\repos\calcuqu\calcuqu\bin\Debug\net8.0\calcuqu.dll
+C:\Users\Marenco\source\repos\calcuqu\calcuqu\bin\Debug\net8.0\calcuqu.pdb
+C:\Users\Marenco\source\repos\calcuqu\calcuqu\obj\Debug\net8.0\calcuqu.dll
+C:\Users\Marenco\source\repos\calcuqu\calcuqu\obj\Debug\net8.0\refint\calcuqu.dll
+C:\Users\Marenco\source\repos\calcuqu\calcuqu\obj\Debug\net8.0\calcuqu.pdb
+C:\Users\Marenco\source\repos\calcuqu\calcuqu\obj\Debug\net8.0\calcuqu.genruntimeconfig.cache
+C:\Users\Marenco\source\repos\calcuqu\calcuqu\obj\Debug\net8.0\ref\calcuqu.dll
